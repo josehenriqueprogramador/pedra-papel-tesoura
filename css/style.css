@@ -1,0 +1,233 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    color:#fff;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:.4s;
+}
+
+body.light{
+    background:linear-gradient(135deg,#dbeafe,#ffffff);
+    color:#111827;
+}
+
+.container{
+    width:95%;
+    max-width:1200px;
+    text-align:center;
+    padding:30px;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.subtitulo{
+    margin-bottom:35px;
+    opacity:.85;
+    font-size:1.2rem;
+}
+
+.placar{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-bottom:40px;
+}
+
+.card{
+    background:rgba(255,255,255,.1);
+    backdrop-filter:blur(10px);
+    border-radius:15px;
+    padding:20px;
+    width:180px;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+body.light .card{
+    background:#fff;
+}
+
+.card h2{
+    font-size:1.2rem;
+    margin-bottom:10px;
+}
+
+.card span{
+    font-size:2.4rem;
+    font-weight:bold;
+}
+
+.arena{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+    margin-bottom:40px;
+    flex-wrap:wrap;
+}
+
+.lado{
+    flex:1;
+}
+
+.opcoes{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.opcoes img{
+    width:120px;
+    cursor:pointer;
+    opacity:.45;
+    transition:.3s;
+    border-radius:20px;
+    padding:10px;
+}
+
+.opcoes img:hover{
+    opacity:1;
+    transform:scale(1.12);
+}
+
+.opcoes img.selecionado{
+    opacity:1;
+    transform:scale(1.15);
+    background:#22c55e;
+}
+
+.enemy-options img{
+    cursor:default;
+}
+
+.vs{
+    font-size:4rem;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+#resultado{
+    font-size:1.6rem;
+    font-weight:bold;
+    min-height:40px;
+}
+
+.botoes{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin:35px 0;
+}
+
+button{
+    border:none;
+    border-radius:10px;
+    padding:14px 24px;
+    font-size:1rem;
+    cursor:pointer;
+    background:#2563eb;
+    color:#fff;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    background:#1d4ed8;
+}
+
+.estatisticas{
+    margin-top:40px;
+    background:rgba(255,255,255,.08);
+    border-radius:15px;
+    padding:25px;
+    display:inline-block;
+    min-width:300px;
+}
+
+body.light .estatisticas{
+    background:#fff;
+}
+
+.estatisticas h2{
+    margin-bottom:15px;
+}
+
+.estatisticas p{
+    margin:8px 0;
+}
+
+footer{
+    margin-top:35px;
+    opacity:.7;
+}
+
+.ganhou{
+    color:#22c55e;
+}
+
+.perdeu{
+    color:#ef4444;
+}
+
+.empate{
+    color:#facc15;
+}
+
+@media(max-width:900px){
+
+.arena{
+flex-direction:column;
+}
+
+.vs{
+font-size:2.8rem;
+}
+
+.opcoes img{
+width:90px;
+}
+
+.card{
+width:150px;
+}
+
+h1{
+font-size:2.2rem;
+}
+
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.08);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+.selecionado{
+animation:pulse .4s;
+}

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pedra Papel Tesoura</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+<div class="container">
+
+
+<h1>✊ Pedra • Papel • Tesoura ✋</h1>
+
+<p class="subtitulo">
+Desafie o computador!
+</p>
+
+
+
+<div class="placar">
+
+<div class="card">
+<h2>Você</h2>
+<span id="playerScore">0</span>
+</div>
+
+
+<div class="card">
+<h2>Empates</h2>
+<span id="drawScore">0</span>
+</div>
+
+
+<div class="card">
+<h2>Computador</h2>
+<span id="enemyScore">0</span>
+</div>
+
+</div>
+
+
+
+
+<div class="arena">
+
+
+
+<div class="lado">
+
+<h2>Você</h2>
+
+<div class="opcoes player-options">
+
+<img 
+src="img/rock.svg"
+data-opt="pedra"
+alt="Pedra">
+
+
+<img 
+src="img/paper.svg"
+data-opt="papel"
+alt="Papel">
+
+
+<img 
+src="img/scissors.svg"
+data-opt="tesoura"
+alt="Tesoura">
+
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="versus">
+
+<div class="vs">
+VS
+</div>
+
+<div id="resultado">
+Escolha uma opção
+</div>
+
+</div>
+
+
+
+
+
+<div class="lado">
+
+<h2>Computador</h2>
+
+
+<div class="opcoes enemy-options">
+
+
+<img 
+src="img/rock.svg"
+data-opt="pedra"
+alt="Pedra">
+
+
+<img 
+src="img/paper.svg"
+data-opt="papel"
+alt="Papel">
+
+
+<img 
+src="img/scissors.svg"
+data-opt="tesoura"
+alt="Tesoura">
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="botoes">
+
+
+<button id="novoJogo">
+
+🔄 Jogar Novamente
+
+</button>
+
+
+
+<button id="resetar">
+
+🗑️ Zerar Placar
+
+</button>
+
+
+
+<button id="tema">
+
+🌙 Tema Escuro
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+<div class="estatisticas">
+
+
+<h2>Estatísticas</h2>
+
+
+<p>
+Partidas:
+<span id="partidas">0</span>
+</p>
+
+
+<p>
+Vitórias:
+<span id="vitorias">0</span>
+</p>
+
+
+<p>
+Derrotas:
+<span id="derrotas">0</span>
+</p>
+
+
+<p>
+Empates:
+<span id="empates">0</span>
+</p>
+
+
+<p>
+Aproveitamento:
+<span id="taxa">0%</span>
+</p>
+
+
+</div>
+
+
+
+
+<footer>
+
+Projeto Pedra Papel Tesoura
+
+</footer>
+
+
+
+</div>
+
+
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>
